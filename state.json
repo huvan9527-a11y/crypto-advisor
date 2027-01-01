@@ -1,16 +1,16 @@
 {
   "BTC": {
     "current_pct": 0,
-    "last_run": "2026-12-30",
-    "last_close": 49997.9,
+    "last_run": "2026-12-31",
+    "last_close": 49387.8,
     "votes": 0,
     "note": "current_pct 为策略假定你已执行后的仓位; 若你实际未执行, 请手动改成真实仓位"
   },
   "ETH": {
     "current_pct": 0,
-    "last_run": "2026-12-30",
-    "last_close": 1596.27,
-    "votes": 0,
+    "last_run": "2026-12-31",
+    "last_close": 1599.54,
+    "votes": 1,
     "note": "current_pct 为策略假定你已执行后的仓位; 若你实际未执行, 请手动改成真实仓位"
   }
 }
